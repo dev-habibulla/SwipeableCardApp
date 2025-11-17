@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "SwipeableCardApp",
+    "slug": "swipeablecardapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.swipeablecardapp"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "ad8c98f8-d13f-48c9-8f1f-5953278ff267"
+      }
+    }
+  }
+}
